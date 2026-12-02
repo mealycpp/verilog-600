@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/mealycpp"><img src="assets/rscl.png" alt="Seal of the Reconfigurable Space Computing Lab (RSCL) at Cal Poly Pomona" width="210"></a>
+</p>
+
+<p align="center">
   <a href="ECE3300_Final_Exam_Study_Guide_600Q.pdf"><img src="https://img.shields.io/badge/Download-the%20book%20(PDF)-c8962a?style=for-the-badge&labelColor=10291a" alt="Download the book (PDF)"></a>
   <a href="https://youtu.be/LRgTZfeUXbw"><img src="https://img.shields.io/badge/Watch-the%2043%20second%20video-c8962a?style=for-the-badge&logo=youtube&logoColor=white&labelColor=10291a" alt="Watch the 43 second video"></a>
 </p>
@@ -110,8 +114,27 @@ Found a mistake? Please open an issue with the question number.
 
 <img src="assets/divider.svg" alt="" width="100%">
 
+## Acknowledgments
+
+The Reconfigurable Space Computing Lab (RSCL@CPP) gratefully acknowledges the support of its sponsors.
+
 <p align="center">
-  <a href="ECE3300_Final_Exam_Study_Guide_600Q.pdf"><img src="assets/cover.png" alt="Cover of the ECE 3300 Final Exam Study Guide" width="260"></a>
+  <img src="assets/sponsors.png" alt="Sponsors: AFRL, Agreement FA8650-24-2-2403; U.S. DoD, Award W911NF-24-1-0265; U.S. Navy NEEC, Grant N00174-23-1-0002; ONR SFRP, Summer Faculty Research Program" width="100%">
+</p>
+
+| Sponsor | Award |
+|---|---|
+| Air Force Research Laboratory (AFRL) | Agreement FA8650-24-2-2403 |
+| U.S. Department of Defense (DoD) | Award W911NF-24-1-0265 |
+| U.S. Navy, Naval Engineering Education Center (NEEC) | Grant N00174-23-1-0002 |
+| Office of Naval Research (ONR) | Summer Faculty Research Program (SFRP) |
+
+<img src="assets/divider.svg" alt="" width="100%">
+
+<p align="center">
+  <a href="ECE3300_Final_Exam_Study_Guide_600Q.pdf"><img src="assets/cover.png" alt="Cover of the ECE 3300 Final Exam Study Guide" width="230"></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/mealycpp"><img src="assets/rscl.png" alt="RSCL seal" width="230"></a>
 </p>
 
 <p align="center">
