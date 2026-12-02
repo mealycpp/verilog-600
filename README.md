@@ -24,8 +24,10 @@ Read a drawn circuit and pick the code. Read a waveform and pick the module. Com
 
 <p align="center">
   <a href="https://youtu.be/LRgTZfeUXbw"><img src="assets/cover.gif" alt="The book cover and title, from the video walkthrough" width="88%"></a><br>
-  <sub>Click to watch the 43-second walkthrough on YouTube.</sub>
+  <sub>Click the picture to watch the 43-second walkthrough on YouTube.</sub>
 </p>
+
+<p align="center"><b>▶ Video: <a href="https://youtu.be/LRgTZfeUXbw">https://youtu.be/LRgTZfeUXbw</a></b></p>
 
 <img src="assets/divider.svg" alt="" width="100%">
 
