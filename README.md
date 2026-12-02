@@ -146,4 +146,12 @@ Director, Reconfigurable Space Computing Lab (RSCL@CPP)<br>
 <a href="https://github.com/mealycpp">github.com/mealycpp</a>
 </p>
 
-<p align="center"><sub>© 2026 Mohamed El-Hadedy. All rights reserved.</sub></p>
+<img src="assets/divider.svg" alt="" width="100%">
+
+## License
+
+**© 2026 Mohamed El-Hadedy. All rights reserved.** This is not an open-source project.
+
+You may download the book and use it for your own personal study, and you may share the link to this page or to the video. You may **not** redistribute or re-host it, modify it, sell it, or use it or its questions in a course, textbook, question bank, exam or product without written permission from the author. See [LICENSE](LICENSE) for the full terms.
+
+Permission requests: mealy@cpp.edu
