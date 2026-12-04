@@ -20,6 +20,28 @@ Read a drawn circuit and pick the code. Read a waveform and pick the module. Com
 
 <img src="assets/divider.svg" alt="" width="100%">
 
+## Now a book: MAAT: Verilog 600
+
+<table>
+<tr>
+<td width="34%" align="center"><img src="assets/maat-cover.jpg" alt="Cover of MAAT: Verilog 600 by Dr. Mohamed El-Hadedy" width="100%"></td>
+<td>
+
+**MAAT: Verilog 600 &mdash; An Introduction to Digital Design in Verilog in 600 Questions, Every Answer Weighed**
+
+The general edition of this study guide, rewritten for any first course in digital design, for self-learners, and for FPGA and RTL interview preparation. Named for Ma'at, the Egyptian goddess of truth: each of its 600 answers has been weighed against a Verilog simulator.
+
+- **Kindle eBook** and **8.5 x 11 in paperback** (294 pages)
+- 17 chapters, 600 questions, an answer table with a one-line reason at the end of every chapter
+
+<img src="https://img.shields.io/badge/Amazon-coming%20soon%20(in%20review)-c8962a?style=for-the-badge&logo=amazon&logoColor=white&labelColor=10291a" alt="Coming soon on Amazon: Kindle and paperback, in review">
+
+</td>
+</tr>
+</table>
+
+<img src="assets/divider.svg" alt="" width="100%">
+
 ## Watch it first
 
 <p align="center">
